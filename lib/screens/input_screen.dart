@@ -15,7 +15,7 @@ class _InputScreenState extends State<InputScreen> {
   double weight=78;
   @override
   Widget build(BuildContext context) {
-    Scaffold(
+    return Scaffold(
             body:Column(
                 children:[
                   Container(

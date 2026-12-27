@@ -25,7 +25,7 @@ class _ResultScreenState extends State<ResultScreen> {
         fontWeight: FontWeight(600),
       ));
     }
-    else if(bmi>=18.5 && bmi<24.9){
+    else if(bmi>=18.5 && bmi<25){
       return Text("NORMAL BMI",
           style:TextStyle(
             color:Color(0xff34C759),
@@ -33,7 +33,7 @@ class _ResultScreenState extends State<ResultScreen> {
             fontWeight: FontWeight(600))
       );
     }
-    else if(bmi>=25 && bmi<29.9){
+    else if(bmi>=25 && bmi<30){
       return Text("OVERWEIGHT BMI",
           style:TextStyle(
             color:Color(0xffFF8D28),
@@ -113,7 +113,7 @@ class _ResultScreenState extends State<ResultScreen> {
                                 ))
                           ),
                           Container(margin:EdgeInsets.only(top:50,right:30),
-                              child:Text(".$leftDecimals",
+                              child:Text(".${leftDecimals.toString().padLeft(2, '0')}",
                                 style:TextStyle(
                                     color:Color(0xff6C63FF),
                                     fontSize: 40,
@@ -145,8 +145,7 @@ class _ResultScreenState extends State<ResultScreen> {
                   SizedBox(height:80),
             Container(
                 width:332,height:75,
-                child:Expanded(
-                    child:ElevatedButton(
+                child:ElevatedButton(
                         style: ButtonStyle(
                             backgroundColor:WidgetStatePropertyAll(
                               Color(0xff6C63FF),
@@ -165,7 +164,6 @@ class _ResultScreenState extends State<ResultScreen> {
                                 color:Colors.white,
                                 fontSize: 17.6
                             )))
-                )
             )
         ]
       )
